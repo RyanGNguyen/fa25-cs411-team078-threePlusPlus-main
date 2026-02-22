@@ -1,0 +1,15 @@
+services:
+  db:
+    image: mysql:8.4.6
+    container_name: ${CONTAINER_NAME} # Container name
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DEV_PASS} # Password
+      MYSQL_DATABASE: ${DEV_DB}   # Database name
+    ports:
+      - ${PORT} # Maps any host port to specified container port
+    volumes:
+      - db_data:/var/lib/mysql # Mounts a named volume for persistent data storage
+    restart: always # Ensures the container restarts automatically if it stops
+
+volumes:
+  db_data: # Defines the named volume for MySQL data persistence

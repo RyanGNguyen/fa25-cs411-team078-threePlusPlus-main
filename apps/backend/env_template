@@ -1,0 +1,12 @@
+# Prod
+DB_HOST="my-instance-ip"
+INSTANCE_CONNECTION_NAME="project_id:region:instance"
+DB_USER="my-db-user"
+DB_PASS="my-db-password"
+DB_NAME="my-database"
+
+# Dev
+CONTAINER_NAME = "dev_db"
+DEV_PASS = "password"
+DEV_DB = "dev_db"
+PORT = "3306"

@@ -1,0 +1,14 @@
+# Environment bs
+.venv
+.env
+.python-version
+__pycache__
+
+# Logs
+logs
+*.log
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
